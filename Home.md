@@ -21,3 +21,5 @@ https://github.com/skullydazed/squarespace-python
 https://developers.lightspeedhq.com/retail/introduction/introduction/
 
 Only auth option for Lightspeed is OAuth, which means human interaction will be required to migrate data from Squarespace to Lightspeed.
+
+3rd-party SDKs: https://github.com/beckf/lightspeed_api/blob/master/lightspeed_api/lightspeed_api.py
